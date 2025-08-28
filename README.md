@@ -1,88 +1,150 @@
 
-# Bank Account CLI System
+# 🏦 Bank System CLI (Java)
 
-## 📌 Project Description
-
-This is a simple **Java console application** that simulates a basic banking system.
-It allows the user to create a bank account and perform common operations like:
-
-* Deposit money
-* Withdraw money (with balance check)
-* Check balance
-* View account information
-
-The project is completely **menu-driven** and runs in the terminal/command prompt.
+A simple **Command-Line Banking System** built in Java.
+It allows users to **create accounts, deposit money, withdraw funds, check balances, and view transaction history**.
+All data is stored in a file (`accounts.dat`), so even after restarting the program, accounts remain available.
 
 ---
 
-## 🛠 Features
+## ✨ Features
 
-* Account creation with account number and account holder name.
-* Default balance of ₹1000 at account creation.
-* Deposit money with validation (amount must be > 0).
-* Withdraw money with validation (cannot withdraw more than balance).
-* Check current balance anytime.
-* Display account details.
-* User-friendly menu system.
+* **Create Account**
+
+  * Default opening balance of ₹1000.
+  * Prevents duplicate account numbers.
+
+* **Login to Account**
+
+  * Access account operations after entering your account number.
+
+* **Account Operations**
+
+  * Deposit Money (updates balance & logs transaction).
+  * Withdraw Money (with balance checks & validations).
+  * Check Balance.
+  * View Account Info.
+  * Transaction History.
+
+* **Persistent Storage**
+
+  * Accounts are stored in `accounts.dat` using Java Serialization.
+  * Data is automatically loaded on program start and saved on exit.
 
 ---
 
-## 📂 File Information
+## ⚙️ How It Works
 
-* `BankSystemCLI.java` → Main program file containing all code.
+1. On program start → Accounts are loaded from `accounts.dat`.
+2. Main Menu → Create a new account or login to an existing one.
+3. Account Menu → Deposit, Withdraw, Check Balance, View Info, Transactions, Logout.
+4. On exit → All accounts are saved back to `accounts.dat`.
 
 ---
 
-## ▶ How to Run
+## 🛠️ Technologies Used
 
-1. Install Java (JDK) on your system.
-2. Save the file as **`BankSystemCLI.java`**.
-3. Open terminal/command prompt in the file directory.
-4. Compile the program:
+* **Java** (Collections, OOP, Serialization)
+* **CLI (Console Input/Output)**
+* **File Handling** for persistent data
 
-   ```
+---
+
+## ▶️ How to Run
+
+1. Save the file as `BankSystemCLI.java`.
+2. Compile the program:
+
+   ```bash
    javac BankSystemCLI.java
    ```
-5. Run the program:
+3. Run the program:
 
-   ```
+   ```bash
    java BankSystemCLI
    ```
-6. Follow the menu to perform banking operations.
 
 ---
 
-## 🎯 Example Run
+## 📂 Files
+
+* `BankSystemCLI.java` → Main code.
+* `accounts.dat` → Stores all bank accounts and transactions.
+
+---
+
+## 📌 Example Run & Outcomes
+
+### 1. Creating a new account
 
 ```
-Enter account number:
-12345
-Enter account holder name:
-Ayush
-✅ Bank Account Created Successfully with ₹1000 opening balance!
+=== BANK SYSTEM ===
+1. Create Account
+2. Login to Account
+3. Exit
+Enter your choice: 1
+Enter account number: 1001
+Enter account holder name: Ayush
+Bank Account Created Successfully with ₹1000 opening balance!
+```
 
-=== BANK MENU ===
+### 2. Depositing money
+
+```
+=== ACCOUNT MENU ===
 1. Deposit Money
 2. Withdraw Money
 3. Check Balance
 4. Account Info
-5. Exit
-Enter your choice: 
+5. Transaction History
+6. Logout
+Enter your choice: 1
+Enter deposit amount: 2000
+Deposit successful! New Balance: ₹3000.00
+```
+
+### 3. Withdrawing money
+
+```
+Enter your choice: 2
+Enter withdrawal amount: 500
+Withdrawal successful! New Balance: ₹2500.00
+```
+
+### 4. Checking balance
+
+```
+Enter your choice: 3
+Current Balance: ₹2500.00
+```
+
+### 5. Viewing account info
+
+```
+Enter your choice: 4
+=== Account Details ===
+Account Holder: Ayush
+Account Number: 1001
+Balance: ₹2500.00
+```
+
+### 6. Viewing transaction history
+
+```
+Enter your choice: 5
+=== Transaction History ===
+Account created with opening balance: ₹1000.0
+Deposited: ₹2000.0 | Balance: ₹3000.0
+Withdrew: ₹500.0 | Balance: ₹2500.0
 ```
 
 ---
 
-## 📖 Learning Outcome
+## 🔮 Future Improvements
 
-* Learned how to use **classes, objects, and methods** in Java.
-* Practiced **menu-driven programming with loops and switch case**.
-* Implemented **basic input validation**.
-* Understood how to simulate real-life systems using simple logic.
-
----
-
-## 👨‍💻 Made By
-
-**Ayush Mahale**
+* Add **PIN/Password authentication**.
+* Allow **custom opening balance**.
+* Add **interest, loans, or recurring deposits**.
+* Create a **GUI version** with JavaFX/Swing.
 
 ---
