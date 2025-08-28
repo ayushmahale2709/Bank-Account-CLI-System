@@ -72,7 +72,12 @@ All data is stored in a file (`accounts.dat`), so even after restarting the prog
 * `accounts.dat` → Stores all bank accounts and transactions.
 
 ---
+## 🎥 Demo
 
+
+👉 [Watch the Demo](https://drive.google.com/file/d/1toOuy_jmrpT2eJDI3EA6y1dWBmyxNMMy/view?usp=sharing)
+
+---
 ## 📌 Example Run & Outcomes
 
 ### 1. Creating a new account
